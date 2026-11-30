@@ -89,8 +89,8 @@
 ## 🚀 Quick Start
 
 ```bash
-git clone https://github.com/<your-username>/module-02-linux-security-recon.git
-cd module-02-linux-security-recon
+git clone https://github.com/kartheeban-chelladurai/Internship-Work.git
+cd Internship-Work/Module-02-Linux-Security-Recon
 
 # Run the read-only audit script on your own Linux machine / lab VM
 chmod +x 01-linux-security-fundamentals/audit-script.sh
@@ -114,7 +114,7 @@ chmod +x 01-linux-security-fundamentals/audit-script.sh
 
 **Intern:** _Your Name_ — Cybersecurity & Ethical Hacking Virtual Intern, **Codomax Digital Solutions**
 **Module:** 02 — Linux, Security Tools & Reconnaissance
-**Connect:** [LinkedIn](https://www.linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username)
+**Connect:** [LinkedIn](https://www.linkedin.com/in/your-profile) · [GitHub](https://github.com/kartheeban-chelladurai)
 
 ---
 
