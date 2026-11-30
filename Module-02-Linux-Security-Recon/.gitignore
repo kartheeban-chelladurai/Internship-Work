@@ -1,0 +1,89 @@
+# =====================================================================
+#  .gitignore — Module 02: Linux, Security Tools & Reconnaissance
+#  Keep sensitive captures, raw scan output and local artefacts OUT of Git.
+# =====================================================================
+
+# ---- Packet captures (may contain credentials / session tokens) ----
+*.pcap
+*.pcapng
+*.cap
+*.pcap.gz
+*.pcapng.gz
+captures/
+
+# ---- Raw / temporary scan output ----
+scans/
+*.nmap
+*.gnmap
+*.xml
+nmap-*.txt
+masscan-*.txt
+gobuster-*.txt
+ffuf-*.json
+nikto-*.txt
+dnsrecon-*.json
+
+# ---- Local audit reports (contain host-specific details) ----
+audit-*.txt
+audit-*.log
+
+# ---- Burp Suite / OWASP ZAP project & report files ----
+*.burp
+*.session
+*.session.*
+zap-reports/
+*.zap
+
+# ---- Secrets, keys, credentials ----
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.der
+*.crt
+id_rsa*
+id_ed25519*
+creds*.txt
+*password*.txt
+loot/
+
+# ---- Wordlists (large, publicly available) ----
+wordlists/
+*.lst
+
+# ---- Logs & temp ----
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+tmp/
+
+# ---- OS files ----
+.DS_Store
+.AppleDouble
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.directory
+.Trash-*
+
+# ---- Editors / IDEs ----
+.vscode/
+.idea/
+*.sublime-workspace
+
+# ---- VM artefacts ----
+*.ova
+*.ovf
+*.vdi
+*.vmdk
+*.vbox-prev
