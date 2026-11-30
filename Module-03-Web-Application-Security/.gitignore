@@ -1,0 +1,62 @@
+# =====================================================================
+#  .gitignore: Module 03 Web Application Security
+# =====================================================================
+
+# ---- Python cache / build ----
+__pycache__/
+*.py[cod]
+*.pyo
+*$py.class
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ---- Virtual environments & secrets ----
+venv/
+.venv/
+env/
+ENV/
+.env
+.env.*
+*.pem
+*.key
+
+# ---- Flask / lab artefacts ----
+instance/
+*.db
+*.sqlite
+*.sqlite3
+# curl cookie jars from the walkthrough
+*.jar
+cookies.txt
+
+# ---- Proxy / scanner output ----
+*.burp
+*.session
+zap-reports/
+*.har
+*.pcap
+*.pcapng
+
+# ---- Logs & temp ----
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# ---- OS files ----
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ---- Editors ----
+.vscode/
+.idea/

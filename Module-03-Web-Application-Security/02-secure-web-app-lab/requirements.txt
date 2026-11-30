@@ -1,0 +1,3 @@
+# Module 03 Secure Web App Lab
+# Werkzeug and Jinja2 are installed automatically as Flask dependencies.
+flask>=3.0,<4.0
